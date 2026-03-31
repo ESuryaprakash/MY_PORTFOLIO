@@ -1,0 +1,468 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Surya Prakash Ediga — Java Full Stack Developer Portfolio" />
+    <title>SURYA PRAKASH EDIGA | Java Full Stack Developer</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./styles.css" />
+    <script defer src="./script.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" id="top">
+      <nav class="nav" aria-label="Primary">
+        <a class="brand" href="#top" aria-label="Go to top">
+          <span class="brand__mark" aria-hidden="true">SP</span>
+          <span class="brand__text">Surya</span>
+        </a>
+
+        <button class="nav__toggle" type="button" aria-label="Open menu" aria-expanded="false">
+          <span class="nav__toggle-line" aria-hidden="true"></span>
+          <span class="nav__toggle-line" aria-hidden="true"></span>
+          <span class="nav__toggle-line" aria-hidden="true"></span>
+        </button>
+
+        <div class="nav__links" data-nav-links>
+          <a class="nav__link" href="#about">About</a>
+          <a class="nav__link" href="#skills">Skills</a>
+          <a class="nav__link" href="#projects">Projects</a>
+          <a class="nav__link" href="#experience">Experience</a>
+          <a class="nav__link" href="#certifications">Certifications</a>
+          <a class="nav__link" href="#achievements">Achievements</a>
+          <a class="nav__link" href="#contact">Contact</a>
+        </div>
+
+        <div class="nav__actions">
+          <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle dark mode">
+            <span class="theme-toggle__icon" aria-hidden="true" data-theme-icon></span>
+            <span class="theme-toggle__text" data-theme-text>Dark</span>
+          </button>
+          <a class="btn btn--ghost" href="#contact">Hire Me</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="section hero" aria-label="Hero">
+        <div class="container hero__grid">
+          <div class="hero__content" data-reveal>
+            <p class="hero__eyebrow">Java Full Stack Developer</p>
+            <h1 class="hero__title">
+              Surya Prakash <span class="hero__title-accent">Ediga</span>
+            </h1>
+            <p class="hero__tagline">
+              Building scalable web applications with Java and modern technologies
+            </p>
+
+            <div class="hero__cta">
+              <a class="btn btn--primary" href="./Surya_Resume.pdf.pdf" download>
+                Download Resume
+              </a>
+              <a class="btn btn--secondary" href="#projects">View Projects</a>
+            </div>
+
+            <div class="hero__social" aria-label="Social links">
+              <a
+                class="icon-link"
+                href="https://github.com/ESuryaprakash"
+                target="_blank"
+                rel="noreferrer"
+                aria-label="GitHub profile"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path
+                    d="M12 2a10 10 0 0 0-3.16 19.48c.5.09.68-.22.68-.48v-1.69c-2.77.6-3.35-1.17-3.35-1.17-.45-1.14-1.1-1.44-1.1-1.44-.9-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.9.83.09-.64.35-1.09.63-1.34-2.21-.25-4.54-1.1-4.54-4.9 0-1.08.39-1.96 1.03-2.65-.1-.26-.45-1.28.1-2.67 0 0 .84-.27 2.75 1.01A9.5 9.5 0 0 1 12 6.8c.85 0 1.7.12 2.5.34 1.9-1.28 2.74-1.01 2.74-1.01.56 1.39.21 2.41.1 2.67.64.69 1.03 1.57 1.03 2.65 0 3.81-2.33 4.64-4.55 4.89.36.3.68.92.68 1.86v2.76c0 .26.18.57.69.47A10 10 0 0 0 12 2Z"
+                  />
+                </svg>
+              </a>
+              <a
+                class="icon-link"
+                href="https://www.linkedin.com/in/surya-prakash-ediga-54842327b/"
+                target="_blank"
+                rel="noreferrer"
+                aria-label="LinkedIn profile"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path
+                    d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.33V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45Z"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero__card" data-reveal data-reveal-delay="120">
+            <div class="hero__card-bg" aria-hidden="true"></div>
+            <div class="hero__card-inner">
+              <p class="hero__card-title">Focused on impact</p>
+              <ul class="hero__highlights">
+                <li><span class="pill">Spring Boot</span> REST APIs, security, JWT</li>
+                <li><span class="pill">React</span> responsive UI & state</li>
+                <li><span class="pill">MySQL</span> schema design & queries</li>
+              </ul>
+              <div class="hero__stats">
+                <div class="stat">
+                  <div class="stat__num">1</div>
+                  <div class="stat__label">Major Project</div>
+                </div>
+                <div class="stat">
+                  <div class="stat__num">3</div>
+                  <div class="stat__label">Internships/Certs</div>
+                </div>
+                <div class="stat">
+                  <div class="stat__num">100%</div>
+                  <div class="stat__label">Responsive</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section" aria-label="About">
+        <div class="container">
+          <div class="section__head" data-reveal>
+            <h2 class="section__title">About Me</h2>
+            <p class="section__subtitle">
+              Motivated fresher focused on clean code, scalable systems, and real-world delivery.
+            </p>
+          </div>
+
+          <div class="about" data-reveal data-reveal-delay="80">
+            <div class="card card--soft">
+              <p>
+                I’m a <strong>Java Full Stack Developer</strong> with experience across
+                <strong>frontend</strong>, <strong>backend</strong>, and <strong>databases</strong>.
+                I enjoy building real-world applications, learning modern patterns, and solving
+                problems end-to-end.
+              </p>
+              <p>
+                I’m actively seeking an <strong>entry-level software developer</strong> role where I
+                can contribute to production projects, collaborate with a team, and grow quickly.
+              </p>
+              <div class="about__chips" aria-label="Highlights">
+                <span class="chip">Java</span>
+                <span class="chip">Spring Boot</span>
+                <span class="chip">React</span>
+                <span class="chip">MySQL</span>
+                <span class="chip">JWT</span>
+                <span class="chip">Git/GitHub</span>
+              </div>
+            </div>
+
+            <div class="card">
+              <h3 class="card__title">Quick Info</h3>
+              <dl class="kv">
+                <div class="kv__row">
+                  <dt>Role</dt>
+                  <dd>Java Full Stack Developer</dd>
+                </div>
+                <div class="kv__row">
+                  <dt>Location</dt>
+                  <dd>India</dd>
+                </div>
+                <div class="kv__row">
+                  <dt>Email</dt>
+                  <dd>
+                    <a href="mailto:esuryaprakash14042001@gmail.com">esuryaprakash14042001@gmail.com</a>
+                  </dd>
+                </div>
+                <div class="kv__row">
+                  <dt>Phone</dt>
+                  <dd><a href="tel:+919398170322">9398170322</a></dd>
+                </div>
+              </dl>
+              <div class="card__actions">
+                <a class="btn btn--secondary" href="#contact">Contact</a>
+                <a class="btn btn--ghost" href="#projects">Projects</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section" aria-label="Skills">
+        <div class="container">
+          <div class="section__head" data-reveal>
+            <h2 class="section__title">Skills</h2>
+            <p class="section__subtitle">A modern stack for building full-stack web apps.</p>
+          </div>
+
+          <div class="grid grid--skills" data-reveal data-reveal-delay="80">
+            <article class="card skill">
+              <h3 class="card__title">Frontend</h3>
+              <div class="skill__tags">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">React.js</span>
+              </div>
+              <div class="meter" aria-label="Frontend proficiency">
+                <div class="meter__bar" style="--w: 82%"></div>
+              </div>
+            </article>
+
+            <article class="card skill">
+              <h3 class="card__title">Backend</h3>
+              <div class="skill__tags">
+                <span class="tag">Java</span>
+                <span class="tag">Spring Boot</span>
+              </div>
+              <div class="meter" aria-label="Backend proficiency">
+                <div class="meter__bar" style="--w: 78%"></div>
+              </div>
+            </article>
+
+            <article class="card skill">
+              <h3 class="card__title">Database</h3>
+              <div class="skill__tags">
+                <span class="tag">MySQL</span>
+              </div>
+              <div class="meter" aria-label="Database proficiency">
+                <div class="meter__bar" style="--w: 70%"></div>
+              </div>
+            </article>
+
+            <article class="card skill">
+              <h3 class="card__title">Tools</h3>
+              <div class="skill__tags">
+                <span class="tag">Git</span>
+                <span class="tag">GitHub</span>
+                <span class="tag">VS Code</span>
+                <span class="tag">IntelliJ</span>
+                <span class="tag">Eclipse</span>
+              </div>
+              <div class="meter" aria-label="Tools proficiency">
+                <div class="meter__bar" style="--w: 75%"></div>
+              </div>
+            </article>
+
+            <article class="card skill">
+              <h3 class="card__title">Concepts</h3>
+              <div class="skill__tags">
+                <span class="tag">OOPs</span>
+                <span class="tag">DSA Basics</span>
+              </div>
+              <div class="meter" aria-label="Concepts proficiency">
+                <div class="meter__bar" style="--w: 72%"></div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section" aria-label="Projects">
+        <div class="container">
+          <div class="section__head" data-reveal>
+            <h2 class="section__title">Projects</h2>
+            <p class="section__subtitle">
+              Highlight project with modular architecture, security, and payments.
+            </p>
+          </div>
+
+          <div class="grid grid--projects" data-reveal data-reveal-delay="80">
+            <article class="card project">
+              <div class="project__top">
+                <h3 class="project__title">Sales Savvy – Modular E-Commerce Platform</h3>
+                <div class="project__links">
+                  <a class="btn btn--ghost btn--sm" href="#" aria-label="GitHub repository (placeholder)">
+                    GitHub
+                  </a>
+                </div>
+              </div>
+
+              <p class="project__desc">
+                Built a scalable e-commerce application with authentication, product, cart, order,
+                and payment modules. Implemented JWT authentication and role-based access (Admin &
+                Customer). Developed REST APIs for products, cart, and orders. Integrated Razorpay
+                payment gateway. Designed MySQL database and secure backend. Created responsive React
+                frontend.
+              </p>
+
+              <div class="project__stack" aria-label="Tech stack">
+                <span class="tag tag--strong">Java</span>
+                <span class="tag tag--strong">Spring Boot</span>
+                <span class="tag tag--strong">React.js</span>
+                <span class="tag tag--strong">MySQL</span>
+                <span class="tag">JWT</span>
+                <span class="tag">Razorpay</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" class="section" aria-label="Experience">
+        <div class="container">
+          <div class="section__head" data-reveal>
+            <h2 class="section__title">Experience</h2>
+            <p class="section__subtitle">Hands-on training and delivery on full-stack applications.</p>
+          </div>
+
+          <div class="timeline" data-reveal data-reveal-delay="80">
+            <article class="card timeline__item">
+              <div class="timeline__meta">
+                <h3 class="timeline__title">Java Full Stack Developer Intern</h3>
+                <p class="timeline__company">KodNest Technologies, Bangalore</p>
+              </div>
+              <ul class="list">
+                <li>Worked on full-stack applications using Java, Spring Boot, React, and MySQL.</li>
+                <li>Built REST APIs and implemented UI flows with a responsive design approach.</li>
+                <li>Practiced Git-based collaboration and clean coding practices.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="certifications" class="section" aria-label="Certifications">
+        <div class="container">
+          <div class="section__head" data-reveal>
+            <h2 class="section__title">Certifications</h2>
+            <p class="section__subtitle">Verified learning and internship completion.</p>
+          </div>
+
+          <div class="grid grid--cards" data-reveal data-reveal-delay="80">
+            <article class="card">
+              <h3 class="card__title">Java Full Stack Developer Internship</h3>
+              <p class="muted">KodNest</p>
+            </article>
+            <article class="card">
+              <h3 class="card__title">Web Development Internship</h3>
+              <p class="muted">CodSoft</p>
+            </article>
+            <article class="card">
+              <h3 class="card__title">Java & MySQL</h3>
+              <p class="muted">HackerRank</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="achievements" class="section" aria-label="Achievements">
+        <div class="container">
+          <div class="section__head" data-reveal>
+            <h2 class="section__title">Achievements</h2>
+            <p class="section__subtitle">Sports leadership and competitive performance.</p>
+          </div>
+
+          <div class="grid grid--cards" data-reveal data-reveal-delay="80">
+            <article class="card">
+              <h3 class="card__title">State-level Basketball Player</h3>
+              <p class="muted">Competitive sports experience with discipline and teamwork.</p>
+            </article>
+            <article class="card">
+              <h3 class="card__title">Inter-college Tournaments Winner</h3>
+              <p class="muted">Represented KSRM College and won inter-college tournaments.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section section--contact" aria-label="Contact">
+        <div class="container">
+          <div class="section__head" data-reveal>
+            <h2 class="section__title">Contact</h2>
+            <p class="section__subtitle">Let’s connect for internships and entry-level roles.</p>
+          </div>
+
+          <div class="contact" data-reveal data-reveal-delay="80">
+            <div class="card">
+              <h3 class="card__title">Reach out</h3>
+              <dl class="kv">
+                <div class="kv__row">
+                  <dt>Email</dt>
+                  <dd>
+                    <a href="mailto:esuryaprakash14042001@gmail.com">esuryaprakash14042001@gmail.com</a>
+                  </dd>
+                </div>
+                <div class="kv__row">
+                  <dt>Phone</dt>
+                  <dd><a href="tel:+919398170322">9398170322</a></dd>
+                </div>
+                <div class="kv__row">
+                  <dt>GitHub</dt>
+                  <dd>
+                    <a href="https://github.com/ESuryaprakash" target="_blank" rel="noreferrer">
+                      github.com/ESuryaprakash
+                    </a>
+                  </dd>
+                </div>
+                <div class="kv__row">
+                  <dt>LinkedIn</dt>
+                  <dd>
+                    <a
+                      href="https://www.linkedin.com/in/surya-prakash-ediga-54842327b/"
+                      target="_blank"
+                      rel="noreferrer"
+                    >
+                      linkedin.com/in/surya-prakash-ediga-54842327b
+                    </a>
+                  </dd>
+                </div>
+              </dl>
+
+              <div class="card__actions">
+                <a class="btn btn--primary" href="mailto:esuryaprakash14042001@gmail.com">
+                  Email Me
+                </a>
+                <a class="btn btn--secondary" href="tel:+919398170322">Call</a>
+              </div>
+            </div>
+
+            <div class="card card--soft">
+              <h3 class="card__title">Quick message</h3>
+              <form class="form" id="contactForm">
+                <label class="field">
+                  <span class="field__label">Your name</span>
+                  <input class="field__input" name="name" autocomplete="name" placeholder="Name" required />
+                </label>
+                <label class="field">
+                  <span class="field__label">Email</span>
+                  <input
+                    class="field__input"
+                    type="email"
+                    name="email"
+                    autocomplete="email"
+                    placeholder="name@example.com"
+                    required
+                  />
+                </label>
+                <label class="field">
+                  <span class="field__label">Message</span>
+                  <textarea
+                    class="field__input field__input--area"
+                    name="message"
+                    rows="4"
+                    placeholder="Hi Surya, I’d like to connect about..."
+                    required
+                  ></textarea>
+                </label>
+                <button class="btn btn--primary" type="submit">Send Message</button>
+                <p class="muted" id="formStatus" role="status" aria-live="polite"></p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <p>© <span id="year"></span> Surya Prakash Ediga. All rights reserved.</p>
+        <a class="footer__top" href="#top">Back to top</a>
+      </div>
+    </footer>
+  </body>
+</html>
+
